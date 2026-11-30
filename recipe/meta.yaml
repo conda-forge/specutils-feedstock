@@ -1,14 +1,14 @@
 {% set python_min = "3.11" %}
 {% set name = "specutils" %}
-{% set version = "2.4.0" %}
+{% set version = "2.5.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: dbe2ac787cbee92d75d705bf93c3695578fd0505fae619c59e0f4ca0a6d4508c
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: c682a8a20c7ec9bfc7a48c1a48c5cf346a401dfe016d84f277c3d7a9d01514e9
 
 build:
   noarch: python
